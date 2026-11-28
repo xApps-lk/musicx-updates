@@ -1,7 +1,7 @@
 {
-    "latestVersion":  6,
-    "versionName":  "1.5.0",
-    "apkUrl":  "https://github.com/xApps-lk/musicx-updates/releases/download/v1.5.0/MusicX_Release.apk",
-    "releaseNotes":  "Optimized Light Mode across Player, Lyrics \u0026 Artist Profiles\nPure Liquid Glass Settings with Dark/Light Mode Toggle\nSimplified Storage Cleaner (Offline Downloads \u0026 Clear All Cache)\nBold Frosted Active Highlights for Lyrics, Equalizer \u0026 Controls",
+    "latestVersion":  7,
+    "versionName":  "1.6.0",
+    "apkUrl":  "https://github.com/xApps-lk/musicx-updates/releases/download/v1.6.0/MusicX_Release.apk",
+    "releaseNotes":  "Music-Only Filtering (Blocks Non-Music YouTube Videos \u0026 Radio)\nSeparated Geo-Located Local \u0026 Global Trending Music Charts\nReorganized Pure Liquid Glass Settings Drawer\nSmooth Liquid Glass Song Options Popup Menus\nInstant CDN-Bypass In-App Update Checks",
     "forceUpdate":  false
 }
