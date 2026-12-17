@@ -1,7 +1,7 @@
 {
-    "latestVersion":  10,
-    "versionName":  "1.9.0",
-    "apkUrl":  "https://github.com/xApps-lk/musicx-updates/releases/download/v1.9.0/MusicX_Global_Release.apk",
-    "releaseNotes":  "Separate Global \u0026 CN Editions with Dedicated OTA Updates\nFixed Clipped Artist Names on Carousel Cards\nFull-Bleed 1:1 Album Art (Removed Black Bars)\nAligned Home Headers \u0026 Smooth Scrolling",
+    "latestVersion":  11,
+    "versionName":  "2.0.0",
+    "apkUrl":  "https://github.com/xApps-lk/musicx-updates/releases/download/v2.0.0/MusicX_Global_Release.apk",
+    "releaseNotes":  "Smooth Anti-Repeat Radio Engine (No More Repeating Songs)\nBlocks Cover, Slowed \u0026 Karaoke Variants in Autoplay\nSinhala \u0026 Multilingual Core-Title Matching\nArtist Interleaving \u0026 Faster Track Transitions\nPersisted Recent Search History",
     "forceUpdate":  false
 }
